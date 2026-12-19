@@ -1,0 +1,22 @@
+site_name: Fiziologia Omului
+site_description: Materiale didactice pentru studenti
+site_url: https://fiziologieovidius.github.io/fiziologia-omului/
+theme:
+  name: material
+  language: ro
+  palette:
+    primary: indigo
+    accent: blue
+  features:
+    - navigation.tabs
+    - navigation.sections
+    - search.highlight
+plugins:
+  - search
+nav:
+  - Acasa: index.md
+  - Fiziologie I: fiziologie-i.md
+  - Fiziologie II: fiziologie-ii.md
+  - Fiziologie Aplicata: fiziologie-aplicata.md
+  - Anunturi: anunturi.md
+  - Bibliografie: bibliografie.md
