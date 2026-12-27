@@ -3,4 +3,4 @@
 ## Materiale didactice
 
 Materialele PDF vor fi adaugate aici.
-[LP 1 – Fiziologie Aplicată](Presentation1.pptx)
+[LP 1 – Fiziologie Aplicată](fiziologie_aplicata_pass.pdf)
