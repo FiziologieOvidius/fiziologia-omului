@@ -1,4 +1,4 @@
-# Fiziologia Omului
+# Fiziologie
 
 Bine ati venit! Aici gasiti materialele didactice in format PDF si informatii pentru studenti.
 
