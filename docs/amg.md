@@ -1,8 +1,8 @@
-# AMG
+# AMG/BFKTR
 
 ## Materiale didactice
 
-Bine ați venit în secțiunea AMG.
+Bine ați venit în secțiunea AMG/BFKTR.
 
 Aici vor fi publicate materialele didactice
 pentru studenți.
